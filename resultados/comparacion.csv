@@ -1,0 +1,48 @@
+﻿,,noisia,rosalia
+descriptivos,nodos,105,237
+descriptivos,aristas,332,1485
+descriptivos,densidad,0.060805860805860805,0.05310019309161124
+descriptivos,conexo,True,True
+descriptivos,grado medio,6.3238095238095235,12.531645569620252
+descriptivos,grado máx,27,39
+descriptivos,radio,2,2
+descriptivos,diámetro,4,4
+descriptivos,vértices en el centro,1,1
+descriptivos,distancia media,2.752197802197802,3.1666666666666665
+descriptivos,clustering medio,0.4147285126901559,0.5560785857604387
+descriptivos,transitividad,0.37037739427271005,0.44607412611979624
+descriptivos,asortatividad (grado),-0.3659961478727737,0.10398114330263344
+descriptivos,afinidad media,0.5325224789156626,0.5253786471380472
+descriptivos,nodos nivel 1,20,25
+descriptivos,nodos nivel 2,84,211
+descriptivos,colaboraciones (' & '),15,5
+centralización,grado,0.20266990291262135,0.11310854670032455
+centralización,cercania,0.36510286377031803,0.42058636499445556
+centralización,intermediacion,0.18260469625123174,0.4762089974792899
+paradoja,<k>,6.3238095238095235,12.531645569620252
+paradoja,<k^2>/<k> (grado medio de un amigo al azar),16.882530120481928,16.334680134680134
+paradoja,% artistas cuyos vecinos tienen más vecinos,80.95238095238095,75.10548523206751
+coef. variación,grado,1.2983573434441646,0.5520510702713186
+coef. variación,excentricidad,0.1277853086863563,0.08528725659441103
+coef. variación,cercania,0.17553803042984428,0.1096047735039518
+coef. variación,armonica,0.2018108814477607,0.11944884681248545
+coef. variación,katz,0.8484036127147034,0.6209667808285061
+coef. variación,vector_propio,1.2296863974481242,1.493524178713361
+coef. variación,pagerank,1.1397352985667097,0.43383666075828853
+coef. variación,intermediacion,2.270172810865138,3.7927569051176926
+coef. variación,intermediacion_newman,1.6738292577223286,1.0798634854089717
+coef. variación,cercania_pond,0.2654535343103537,0.13892883143306203
+coef. variación,intermediacion_pond,2.7002859406820487,3.299935393384238
+coef. variación,pagerank_pond,1.2063461029669273,0.48918669321419833
+Spearman con oyentes,grado,0.14595451107719243,-0.06805890208911622
+Spearman con oyentes,excentricidad,-0.17386921836688282,-0.06422898640560197
+Spearman con oyentes,cercania,0.19192122938493777,0.0345706559135049
+Spearman con oyentes,armonica,0.17927528929634398,0.016619321223273722
+Spearman con oyentes,katz,0.15629689751138653,-0.32064888531713215
+Spearman con oyentes,vector_propio,0.15872074361727131,-0.5634146385436818
+Spearman con oyentes,pagerank,0.11802763974625068,0.07792136963558219
+Spearman con oyentes,intermediacion,0.17508138575676788,0.19047647017258687
+Spearman con oyentes,intermediacion_newman,0.11904568470525058,0.1728404298857496
+Spearman con oyentes,cercania_pond,0.024020319303338172,0.16950053997140585
+Spearman con oyentes,intermediacion_pond,0.16286056971589485,0.2810568641001888
+Spearman con oyentes,pagerank_pond,0.04799917064068007,0.16112061645082834

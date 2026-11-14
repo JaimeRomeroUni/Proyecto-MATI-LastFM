@@ -1,0 +1,18 @@
+﻿,valor
+nodos,237
+aristas,1485
+densidad,0.05310019309161124
+conexo,True
+grado medio,12.531645569620252
+grado máx,39
+radio,2
+diámetro,4
+vértices en el centro,1
+distancia media,3.1666666666666665
+clustering medio,0.5560785857604387
+transitividad,0.44607412611979624
+asortatividad (grado),0.10398114330263344
+afinidad media,0.5253786471380472
+nodos nivel 1,25
+nodos nivel 2,211
+colaboraciones (' & '),5
