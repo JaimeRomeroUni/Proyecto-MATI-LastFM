@@ -1,386 +1,1493 @@
 ﻿source,target,weight
-AQUIHAYAQUIHAY,C. Tangana,0.386757
-AQUIHAYAQUIHAY,Rusowsky,0.301928
-Abhir,C. Tangana,0.520077
-Abhir,Rusowsky,0.311384
+ADÉLA,Ariana Grande,0.629831
+ADÉLA,Audrey Hobert,0.54404
+ADÉLA,Bebe Rexha,0.363345
+ADÉLA,Chappell Roan,0.413334
+ADÉLA,Charli xcx,0.571224
+ADÉLA,Kim Petras,0.854718
+ADÉLA,Madison Beer,0.367898
+ADÉLA,Melanie Martinez,0.375506
+ADÉLA,PinkPantheress,0.46356
+ADÉLA,Rebecca Black,0.908777
+ADÉLA,Sabrina Carpenter,0.355339
+ADÉLA,Slayyyter,0.926478
+ADÉLA,Tate McRae,0.517319
+ADÉLA,Tove Lo,0.379151
+ADÉLA,Zara Larsson,0.326604
+AQUIHAYAQUIHAY,C. Tangana,0.417585
+AQUIHAYAQUIHAY,Cruz Cafuné,0.470413
+AQUIHAYAQUIHAY,Latin mafia,0.460289
+AQUIHAYAQUIHAY,MÉNE,1.0
+AQUIHAYAQUIHAY,Rels B,0.5181
+AQUIHAYAQUIHAY,Rusowsky,0.413811
+AQUIHAYAQUIHAY,Sen Senra,0.745451
+Abhir,Alizzz,0.443821
+Abhir,C. Tangana,0.545558
+Abhir,Cruz Cafuné,0.81432
+Abhir,Diego 900,0.833427
+Abhir,Judeline,0.215922
+Abhir,Juicy BAE,0.624337
+Abhir,L'haine,1.0
+Abhir,LABLACKIE,0.321161
+Abhir,Ralphie Choo,0.063919
+Abhir,Rusowsky,0.302748
+Abhir,TRISTÁN!,0.327176
+Absolutely,Cynthia Erivo,0.187824
+Absolutely,FLO,0.237187
+Absolutely,Leigh-Anne,0.446186
+Absolutely,Mabel,0.166807
+Absolutely,Madison Beer,0.194189
+Absolutely,Naomi Scott,0.415446
 Absolutely,RAYE,1.0
-Addison Rae,ADÉLA,0.738152
-Addison Rae,Ariana Grande,0.536037
-Addison Rae,Britney Spears,0.446963
-Addison Rae,Camila Cabello,0.43608
-Addison Rae,Caroline Polachek,0.430254
+Absolutely,RAYE & 070 Shake,0.360219
+Absolutely,Sienna Spiro,0.513019
+Addison Rae,ADÉLA,0.780858
+Addison Rae,Ariana Grande,0.54759
+Addison Rae,Audrey Hobert,0.393921
+Addison Rae,Britney Spears,0.456971
+Addison Rae,Caroline Polachek,0.467656
+Addison Rae,Chappell Roan,0.511487
 Addison Rae,Charli xcx,1.0
-Addison Rae,Kim Petras,0.85815
-Addison Rae,Lana Del Rey,0.489493
-Addison Rae,Lorde,0.843111
-Addison Rae,Madonna,0.457203
-Addison Rae,Olivia Rodrigo,0.433733
-Addison Rae,PinkPantheress,0.577874
-Addison Rae,ROSALÍA,0.481801
-Addison Rae,Rebecca Black,0.566778
-Addison Rae,Rose Gray,0.496564
-Addison Rae,Sabrina Carpenter,0.512852
-Addison Rae,Sky Ferreira,0.585657
-Addison Rae,Slayyyter,0.890382
-Addison Rae,Tate McRae,0.504151
-Addison Rae,Zara Larsson,0.4755
-Addison Rae,cece natalie,0.429928
-Adele,RAYE,0.328192
-Agnes,RAYE,0.314771
-Agorazein,C. Tangana,0.822786
-Aitana,Amaia,0.764264
-Aitana,Ana Guerra,0.317718
-Aitana,Ana Mena,0.886016
+Addison Rae,Kim Petras,0.882865
+Addison Rae,Lana Del Rey,0.509327
+Addison Rae,Lorde,0.814832
+Addison Rae,Madonna,0.468192
+Addison Rae,Melanie Martinez,0.297693
+Addison Rae,Olivia Rodrigo,0.45023
+Addison Rae,PinkPantheress,0.712151
+Addison Rae,ROSALÍA,0.454742
+Addison Rae,Rebecca Black,0.57902
+Addison Rae,Remy Bond,0.563567
+Addison Rae,Rose Gray,0.545072
+Addison Rae,Sabrina Carpenter,0.524561
+Addison Rae,Selena Gomez,0.448754
+Addison Rae,Sky Ferreira,0.730139
+Addison Rae,Slayyyter,0.896597
+Addison Rae,Tate McRae,0.504443
+Addison Rae,Troye Sivan,0.500337
+Addison Rae,Zara Larsson,0.472238
+Addison Rae,cece natalie,0.457147
+Adele,Beyoncé,0.630534
+Adele,Cynthia Erivo,0.506682
+Adele,Jessie J,0.502064
+Adele,Miley Cyrus,0.477803
+Adele,Olivia Dean,0.522292
+Adele,RAYE,0.695393
+Adele,Sienna Spiro,0.707825
+Agnes,Annie,0.389197
+Agnes,Jessie Ware,1.0
+Agnes,Kylie Minogue,0.703106
+Agnes,Lady Gaga,0.539896
+Agnes,Leigh-Anne,0.628769
+Agnes,Lykke Li,0.583604
+Agnes,Melanie C,0.722536
+Agnes,RAYE,0.323825
+Agnes,Robyn,0.92642
+Agnes,Robyn & La Bagatelle Magique,0.272235
+Agnes,Rose Gray,0.905292
+Agnes,Róisín Murphy,0.300982
+Agnes,Röyksopp & Robyn,0.337041
+Agnes,Sophie Ellis-Bextor,0.816677
+Agnes,Tove Lo,0.61344
+Aitana,Alba Reche,0.370295
+Aitana,Amaia,0.758475
+Aitana,Amaral,0.298307
+Aitana,Ana Mena,0.970884
+Aitana,BAJOCERO X,0.400194
 Aitana,Belén Aguilera,1.0
-Aitana,Chanel,0.46958
-Aitana,Danna Paola,0.397211
-Aitana,Edurne,0.322594
-Aitana,Emilia,0.418597
-Aitana,Guitarricadelafuente,0.432632
-Aitana,Judeline,0.386536
-Aitana,La Oreja de Van Gogh,0.31272
-Aitana,Leire MArtinez,0.380132
-Aitana,Lola Indigo,0.760876
-Aitana,Luna Ki,0.314508
-Aitana,Mafalda Cardenal,0.374803
-Aitana,Malú,0.307498
-Aitana,NATHY PELUSO,0.393033
-Aitana,Natalia Lacunza,0.641338
-Aitana,ROSALÍA,0.429302
-Aitana,Rigoberta Bandini,0.612443
-Aitana,Samuraï,0.461449
-Aitana,Vicco,0.60922
-Aitana,chiara oliver,0.443568
-Alanis Yuki,Rusowsky,0.527291
-Alba Reche,Amaia,0.359579
-Alba Reche,Natalia Lacunza,0.813675
-Alejandra Guzmán,Shakira,0.495011
-Alemán,C. Tangana,0.358698
-Alizzz,C. Tangana,0.644566
-Alizzz,Guitarricadelafuente,0.239412
-Alizzz,Judeline,0.39586
-Alizzz,Rusowsky,0.312239
-Allie X,Caroline Polachek,0.378438
-Amaia,Amaral,0.473075
-Amaia,Ana Mena,0.3791
-Amaia,Belén Aguilera,0.99373
-Amaia,CHICA SOBRESALTO,0.394949
-Amaia,Cariño,0.444441
-Amaia,Guitarricadelafuente,0.944228
-Amaia,Jimena Amarillo,0.382823
-Amaia,Judeline,0.986418
-Amaia,La Bien Querida,0.490653
-Amaia,NATHY PELUSO,0.601186
-Amaia,Natalia Lacunza,0.99006
-Amaia,ROSALÍA,0.528343
+Aitana,Cariño,0.244786
+Aitana,Chanel,0.53412
+Aitana,Danna Paola,0.549363
+Aitana,Edurne,0.576969
+Aitana,Emilia,0.47948
+Aitana,Guitarricadelafuente,0.416167
+Aitana,Judeline,0.394198
+Aitana,La Oreja de Van Gogh,0.316076
+Aitana,Leire MArtinez,0.543978
+Aitana,Lola Indigo,1.0
+Aitana,Luna Ki,0.535079
+Aitana,Mafalda Cardenal,0.814564
+Aitana,Malú,0.65564
+Aitana,Mayo,0.559627
+Aitana,NATHY PELUSO,0.385687
+Aitana,Natalia Lacunza,0.63675
+Aitana,Pol Granch,0.71877
+Aitana,ROSALÍA,0.435038
+Aitana,ROSALÍA & Rauw Alejandro,0.2264
+Aitana,Rigoberta Bandini,0.782316
+Aitana,Samantha Hudson,0.57915
+Aitana,Samuraï,0.534256
+Aitana,Vicco,0.673816
+Aitana,chiara oliver,0.461244
+Alanis Yuki,AQUIHAYAQUIHAY,0.651183
+Alanis Yuki,C. Tangana,0.224138
+Alanis Yuki,Rusowsky,1.0
+Alba Reche,Amaia,0.364844
+Alba Reche,Ana Mena,0.126944
+Alba Reche,Belén Aguilera,0.438098
+Alba Reche,CHICA SOBRESALTO,0.687189
+Alba Reche,Cariño,0.133557
+Alba Reche,Claudia Arenas,0.20353
+Alba Reche,Lola Indigo,0.607799
+Alba Reche,Luna Ki,0.131506
+Alba Reche,Natalia Lacunza,1.0
+Alba Reche,Rigoberta Bandini,0.166316
+Alba Reche,Ruslana,0.24382
+Alba Reche,Samuraï,0.421825
+Alba Reche,Sen Senra,0.127275
+Alba Reche,Zahara,0.197813
+Alba Reche,chiara oliver,0.446711
+Alejandra Guzmán,Belinda,0.463733
+Alejandra Guzmán,Fey,0.459669
+Alejandra Guzmán,Gloria Trevi,1.0
+Alejandra Guzmán,Paulina Rubio,0.689493
+Alejandra Guzmán,Shakira,0.513659
+Alejandra Guzmán,Thalía,0.449402
+Alejandro Sanz,Juanes,0.603693
+Alejandro Sanz,Laura Pausini,0.578882
+Alejandro Sanz,Ricky Martin,0.8515
+Alejandro Sanz,Shakira,0.476895
+Alizzz,Arde Bogotá,0.316132
+Alizzz,BAJOCERO X,0.13927
+Alizzz,C. Tangana,1.0
+Alizzz,Cruz Cafuné,0.37384
+Alizzz,Guitarricadelafuente,0.500623
+Alizzz,Judeline,0.6019
+Alizzz,L'haine,0.316477
+Alizzz,LABLACKIE,0.19588
+Alizzz,Pol Granch,0.738297
+Alizzz,Rels B,0.355645
+Alizzz,Rigoberta Bandini,0.803938
+Alizzz,Rusowsky,0.631166
+Alizzz,Soto Asa,0.380322
+Alizzz,TRISTÁN!,0.330057
+Allie X,Caroline Polachek,0.686485
+Allie X,Jessie Ware,0.416541
+Allie X,Kim Petras,0.705517
+Allie X,Magdalena Bay,0.691314
+Allie X,Marina,1.0
+Allie X,Marina & the Diamonds,0.664353
+Allie X,Ramona Lisa,0.131455
+Allie X,Rina Sawayama,1.0
+Allie X,Rose Gray,0.976764
+Allie X,Sky Ferreira,0.76028
+Allie X,Slayyyter,0.646575
+Allie X,Tove Lo,0.827217
+Amaia,Amaral,0.467737
+Amaia,Ana Mena,0.385599
+Amaia,Belén Aguilera,1.0
+Amaia,CHICA SOBRESALTO,0.592641
+Amaia,Cariño,0.550175
+Amaia,Guitarricadelafuente,0.9412
+Amaia,Jimena Amarillo,0.589707
+Amaia,Judeline,0.968446
+Amaia,La Bien Querida,0.702141
+Amaia,Luna Ki,0.449449
+Amaia,Mayo,0.344713
+Amaia,NATHY PELUSO,0.594705
+Amaia,Natalia Lacunza,0.993799
+Amaia,Pol Granch,0.45273
+Amaia,ROSALÍA,0.537484
+Amaia,ROSALÍA & Rauw Alejandro,0.274192
 Amaia,Rigoberta Bandini,1.0
-Amaia,Ruslana,0.424945
-Amaia,Rusowsky,0.409548
-Amaia,Samantha Hudson,0.526289
-Amaia,Samuraï,0.54367
-Amaia,Sen Senra,0.41684
-Amaia,Zahara,0.639904
-Amaia,pablopablo,0.816773
-Ana Mena,Belén Aguilera,0.728225
-Ana Mena,Natalia Lacunza,0.401163
-Anahí,Shakira,0.579589
-Anitta,KAROL G,0.480065
-Arde Bogotá,Guitarricadelafuente,0.25479
-Ariana Grande,Lana Del Rey,0.362796
-Audrey Hobert,Lorde,0.619006
-BAJOCERO X,Belén Aguilera,0.625889
-Bad Bunny,KAROL G,0.587008
-Bad Gyal,BEA PELEA,0.505942
-Bad Gyal,Isabella Lovestory,0.454569
-Bad Gyal,Judeline,0.830849
-Bad Gyal,KAROL G,0.586298
-Bad Gyal,LABLACKIE,0.310135
-Bad Gyal,La Goony Chonga,0.388525
-Bad Gyal,La Mafia del Amor,0.377298
+Amaia,Ruslana,0.444885
+Amaia,Rusowsky,0.391904
+Amaia,Samantha Hudson,1.0
+Amaia,Samuraï,0.522711
+Amaia,Sen Senra,0.434368
+Amaia,Soleá Morente,0.630993
+Amaia,Zahara,0.754539
+Amaia,pablopablo,0.805668
+Amaral,CHICA SOBRESALTO,0.373794
+Amaral,La Oreja de Van Gogh,0.904039
+Amaral,Leire MArtinez,0.357424
+Amaral,Malú,0.860774
+Amaral,Rigoberta Bandini,0.604441
+Amaral,Zahara,0.594661
+Ana Mena,Becky G,0.543729
+Ana Mena,Belén Aguilera,0.828624
+Ana Mena,Chanel,0.658592
+Ana Mena,Claudia Arenas,0.325408
+Ana Mena,Edurne,0.656602
+Ana Mena,La Oreja de Van Gogh,0.393786
+Ana Mena,Leire MArtinez,0.462715
+Ana Mena,Lola Indigo,0.991988
+Ana Mena,Luna Ki,0.667158
+Ana Mena,Mafalda Cardenal,0.476296
+Ana Mena,Malú,0.723936
+Ana Mena,María Escarmiento,0.526167
+Ana Mena,Mayo,0.340977
+Ana Mena,Natalia Lacunza,0.419317
+Ana Mena,Niña Pastori,0.470347
+Ana Mena,Pol Granch,0.697987
+Ana Mena,ROSALÍA & Rauw Alejandro,0.122837
+Ana Mena,Rigoberta Bandini,0.717457
+Ana Mena,Samantha Hudson,0.362823
+Ana Mena,Samuraï,0.573633
+Ana Mena,Tini,0.306558
+Ana Mena,Vicco,1.0
+Ana Mena,chiara oliver,0.158945
+Ana Mena,pablopablo,0.079242
+Anahí,Belinda,0.623193
+Anahí,Danna Paola,0.206309
+Anahí,Fey,0.202566
+Anahí,Gloria Trevi,0.20195
+Anahí,Miley Cyrus,0.294243
+Anahí,Paty Cantú,0.222904
+Anahí,Paulina Rubio,0.240256
+Anahí,Shakira,0.565073
+Anahí,Thalía,0.403607
+Anitta,Becky G,0.319746
+Anitta,Gaby Amarantos,0.473182
+Anitta,IZA,0.623373
+Anitta,Ivete Sangalo,0.449703
+Anitta,KAROL G,0.500716
+Anitta,Karol Conká,0.380485
+Anitta,Marina Sena,0.611818
+Anitta,Pabllo Vittar,0.963791
+Anitta,Urias,0.370774
+Annie,Dannii Minogue,0.629506
+Annie,Kylie Minogue,0.490675
+Annie,Nicola Roberts,0.606881
+Annie,Robyn,0.473614
+Annie,Róisín Murphy,0.488636
+Annie,Röyksopp & Robyn,0.289958
+Annie,Sophie Ellis-Bextor,0.65845
+Arde Bogotá,Carolina Durante,0.418015
+Arde Bogotá,Guitarricadelafuente,0.250936
+Arde Bogotá,La Maravillosa Orquesta del Alcohol,0.077826
+Arde Bogotá,Valeria Castro,0.543551
+Ariana Grande,Beyoncé,0.551561
+Ariana Grande,Billie Eilish,0.29725
+Ariana Grande,Cynthia Erivo,0.664671
+Ariana Grande,FLO,0.661131
+Ariana Grande,Jade,0.477464
+Ariana Grande,Lana Del Rey,0.366027
+Ariana Grande,Madison Beer,0.893059
+Ariana Grande,Mariah Carey,0.467962
+Ariana Grande,Melanie Martinez,0.33455
+Ariana Grande,Olivia Rodrigo,0.835128
+Ariana Grande,PinkPantheress,0.420529
+Ariana Grande,RAYE & 070 Shake,0.271183
+Ariana Grande,Sabrina Carpenter,0.801796
+Ariana Grande,Tate McRae,0.614228
+Ariana Grande,Taylor Swift,0.411421
+Ariana Grande,Zara Larsson,0.581232
+Audrey Hobert,Carly Rae Jepsen,0.408742
+Audrey Hobert,Chappell Roan,0.445368
+Audrey Hobert,Gracie Abrams,1.0
+Audrey Hobert,Lorde,0.612024
+Audrey Hobert,Olivia Rodrigo,0.64613
+Audrey Hobert,Rebecca Black,0.394769
+Audrey Hobert,Taylor Swift,0.460489
+Audrey Hobert,Troye Sivan,0.550739
+BAJOCERO X,Belén Aguilera,1.0
+BAJOCERO X,Guitarricadelafuente,0.417048
+BAJOCERO X,Jimena Amarillo,0.137038
+BAJOCERO X,Judeline,0.258118
+BAJOCERO X,La Cruz,0.212052
+BAJOCERO X,Lola Indigo,0.350246
+BAJOCERO X,Luna Ki,0.325001
+BAJOCERO X,Pol Granch,0.469138
+BAJOCERO X,Rigoberta Bandini,0.588166
+BAJOCERO X,Samuraï,0.387382
+BAJOCERO X,Valeria Castro,0.196878
+BAJOCERO X,chiara oliver,0.161327
+BEA PELEA,Isabella Lovestory,0.315711
+BEA PELEA,La Goony Chonga,0.792855
+BEA PELEA,Metrika,0.644788
+BEA PELEA,Ms Nina,0.744135
+BEA PELEA,Paloma Mami,0.18596
+BEA PELEA,Six Sex,0.47039
+BEA PELEA,Soto Asa,0.887981
+BEA PELEA,TOMASA DEL REAL,1.0
+BEA PELEA,Tokischa,0.241395
+BEA PELEA,Yeri MUA,0.210029
+Bad Bunny,Feid,0.562648
+Bad Bunny,J Balvin,0.884908
+Bad Bunny,KAROL G,0.578585
+Bad Bunny,Latin mafia,0.138808
+Bad Bunny,Rauw Alejandro,0.92533
+Bad Bunny,Rels B,0.440695
+Bad Bunny,Tokischa,0.348399
+Bad Gyal,BEA PELEA,0.754681
+Bad Gyal,Isabella Lovestory,0.66639
+Bad Gyal,Judeline,0.851145
+Bad Gyal,KAROL G,0.620251
+Bad Gyal,LABLACKIE,0.393923
+Bad Gyal,La Cruz,0.559954
+Bad Gyal,La Goony Chonga,0.446465
+Bad Gyal,La Mafia del Amor,0.373799
 Bad Gyal,La Zowi,1.0
-Bad Gyal,Maria Becerra,0.325914
-Bad Gyal,María Escarmiento,0.342752
-Bad Gyal,Metrika,0.762873
-Bad Gyal,Ms Nina,0.521158
-Bad Gyal,Paloma Mami,0.417329
-Bad Gyal,ROSALÍA,0.692211
-Bad Gyal,Six Sex,0.401267
-Bad Gyal,Soto Asa,0.596278
-Bad Gyal,TOMASA DEL REAL,0.383477
-Bad Gyal,Taichu,0.390051
-Bad Gyal,Tokischa,0.527636
-Bad Gyal,Yeri MUA,0.296579
-Bebe Rexha,RAYE,0.336364
+Bad Gyal,Maria Becerra,0.324529
+Bad Gyal,María Escarmiento,1.0
+Bad Gyal,Metrika,1.0
+Bad Gyal,Ms Nina,0.512379
+Bad Gyal,Paloma Mami,0.562327
+Bad Gyal,ROSALÍA,0.707564
+Bad Gyal,Six Sex,0.558068
+Bad Gyal,Soto Asa,0.604872
+Bad Gyal,TOMASA DEL REAL,0.39044
+Bad Gyal,Taichu,0.528429
+Bad Gyal,Tokischa,1.0
+Bad Gyal,Yeri MUA,0.422659
+Bebe Rexha,Becky G,0.403311
+Bebe Rexha,Gwen Stefani,0.384409
+Bebe Rexha,Halsey,0.700776
+Bebe Rexha,Kim Petras,0.678103
+Bebe Rexha,Leigh-Anne,0.174023
+Bebe Rexha,Mabel,0.720585
+Bebe Rexha,Madison Beer,0.443604
+Bebe Rexha,Miley Cyrus,0.505135
+Bebe Rexha,RAYE,0.351587
+Bebe Rexha,Selena Gomez,0.554268
+Bebe Rexha,Sienna Spiro,0.440966
+Bebe Rexha,Tove Lo,0.94882
+Bebe Rexha,Zara Larsson,1.0
+Becky G,Danna Paola,0.435989
+Becky G,Emilia,0.480832
+Becky G,J Balvin,0.384766
+Becky G,Jennifer Lopez,0.340118
 Becky G,KAROL G,1.0
-Belinda,NATHY PELUSO,0.376903
-Belinda,Shakira,0.84369
-Belén Aguilera,CHICA SOBRESALTO,0.400447
-Belén Aguilera,Chanel,0.469075
-Belén Aguilera,Claudia Arenas,0.452022
-Belén Aguilera,Edurne,0.435193
-Belén Aguilera,Guitarricadelafuente,0.572996
-Belén Aguilera,Judeline,0.70733
-Belén Aguilera,Lola Indigo,0.575313
-Belén Aguilera,Luna Ki,0.600013
-Belén Aguilera,NATHY PELUSO,0.513479
+Becky G,La Cruz,0.459209
+Becky G,Mabel,0.355144
+Becky G,Maluma,0.372174
+Becky G,Natti Natasha,1.0
+Becky G,Selena Gomez,0.403674
+Becky G,Tini,0.522002
+Belinda,Danna Paola,1.0
+Belinda,Fey,0.642257
+Belinda,Gloria Trevi,0.56222
+Belinda,Julieta Venegas,0.640805
+Belinda,NATHY PELUSO,0.384147
+Belinda,Paty Cantú,1.0
+Belinda,Paulina Rubio,1.0
+Belinda,Shakira,0.855441
+Belinda,Thalía,0.543198
+Belén Aguilera,CHICA SOBRESALTO,0.712156
+Belén Aguilera,Cariño,0.200427
+Belén Aguilera,Chanel,0.546214
+Belén Aguilera,Claudia Arenas,0.465305
+Belén Aguilera,Edurne,0.738025
+Belén Aguilera,Emilia,0.248835
+Belén Aguilera,Guitarricadelafuente,0.559439
+Belén Aguilera,Judeline,0.71252
+Belén Aguilera,Juicy BAE,0.311762
+Belén Aguilera,Leire MArtinez,0.46682
+Belén Aguilera,Lola Indigo,0.770927
+Belén Aguilera,Luna Ki,1.0
+Belén Aguilera,Mayo,0.674015
+Belén Aguilera,NATHY PELUSO,0.509295
 Belén Aguilera,Natalia Lacunza,1.0
-Belén Aguilera,ROSALÍA,0.450788
-Belén Aguilera,Rigoberta Bandini,0.587067
-Belén Aguilera,Ruslana,0.464153
-Belén Aguilera,Samantha Hudson,0.406677
-Belén Aguilera,Samuraï,0.844829
-Belén Aguilera,Vicco,0.389794
-Belén Aguilera,Zahara,0.411215
-Belén Aguilera,chiara oliver,0.417444
-Beyoncé,RAYE,0.344118
-Billie Eilish,Lana Del Rey,0.445364
-Britney Spears,Madonna,0.605717
-Britney Spears,Shakira,0.514633
-Buika,Estrella Morente,0.272824
+Belén Aguilera,Pol Granch,0.767056
+Belén Aguilera,ROSALÍA,0.441047
+Belén Aguilera,ROSALÍA & Rauw Alejandro,0.239616
+Belén Aguilera,Rebe,0.10409
+Belén Aguilera,Rigoberta Bandini,0.749503
+Belén Aguilera,Ruslana,0.646211
+Belén Aguilera,Samantha Hudson,0.978497
+Belén Aguilera,Samuraï,1.0
+Belén Aguilera,Soleá Morente,0.592638
+Belén Aguilera,TRISTÁN!,0.124677
+Belén Aguilera,Valeria Castro,0.335723
+Belén Aguilera,Vicco,0.451769
+Belén Aguilera,Zahara,0.683212
+Belén Aguilera,chiara oliver,0.448581
+Beyoncé,Cynthia Erivo,0.201732
+Beyoncé,FLO,0.214716
+Beyoncé,Janet Jackson,0.49714
+Beyoncé,Mariah Carey,0.231035
+Beyoncé,RAYE,0.361019
+Beyoncé,RAYE & 070 Shake,0.276123
+Billie Eilish,Chappell Roan,0.490925
+Billie Eilish,Gracie Abrams,0.369344
+Billie Eilish,Halsey,0.271767
+Billie Eilish,Lana Del Rey,0.433378
+Billie Eilish,Lorde,0.34042
+Billie Eilish,Madison Beer,0.33287
+Billie Eilish,Marina,0.270045
+Billie Eilish,Melanie Martinez,0.514027
+Billie Eilish,Olivia Rodrigo,0.564769
+Billie Eilish,Remy Bond,0.225804
+Billie Eilish,Sabrina Carpenter,0.28975
+Billie Eilish,Tate McRae,0.331333
+Britney Spears,Christina Aguilera,0.973951
+Britney Spears,Gwen Stefani,0.524209
+Britney Spears,Janet Jackson,0.569541
+Britney Spears,Jennifer Lopez,0.776335
+Britney Spears,Kylie Minogue,0.821961
+Britney Spears,Lady Gaga,0.780629
+Britney Spears,Madonna,1.0
+Britney Spears,Mariah Carey,0.626868
+Britney Spears,Miley Cyrus,0.53807
+Britney Spears,Shakira,0.507498
+Britney Spears,Spice Girls,0.559587
+Buika,Diego El Cigala,1.0
+Buika,Estrella Morente,0.573662
+Buika,Niña Pastori,0.59144
+Buika,Ojos de Brujo,0.551291
+Buika,Sílvia Pérez Cruz,0.363212
+Buika,Vicente Amigo,0.477522
 C. Tangana,Cruz Cafuné,1.0
-C. Tangana,DeLaOssa,0.567013
-C. Tangana,Dellafuente,0.694556
-C. Tangana,Diego 900,0.335546
-C. Tangana,Hoke,0.526962
-C. Tangana,Judeline,0.497421
-C. Tangana,Juicy BAE,0.367516
-C. Tangana,Kidd Keo,0.35124
-C. Tangana,Milo j,0.307464
-C. Tangana,NATHY PELUSO,0.440861
-C. Tangana,ROSALÍA,0.339689
-C. Tangana,Recycled J,0.486114
-C. Tangana,Rels B,0.640655
-C. Tangana,Rusowsky,0.784698
-C. Tangana,Sen Senra,0.685698
-C. Tangana,Sticky M.A.,0.526107
-C. Tangana,Yung Beef,0.596877
-CHAMELEO,DUDA BEAT,0.491978
-CHICA SOBRESALTO,Natalia Lacunza,0.518796
-Camarón de la Isla,Estrella Morente,0.745706
-Carly Rae Jepsen,Caroline Polachek,0.342956
-Carly Rae Jepsen,Madonna,0.315988
-Carolina Durante,Guitarricadelafuente,0.418943
-Caroline Polachek,Cecile Believe,0.415738
-Caroline Polachek,Charli xcx,0.586793
-Caroline Polachek,Eartheater,0.451771
-Caroline Polachek,Grimes,0.335899
-Caroline Polachek,Hyd,0.408997
-Caroline Polachek,Kim Petras,0.297639
-Caroline Polachek,Lorde,0.921823
-Caroline Polachek,Magdalena Bay,0.462819
-Caroline Polachek,Oklou,0.867161
-Caroline Polachek,ROSALÍA,0.555444
+C. Tangana,Diego 900,0.344163
+C. Tangana,Judeline,0.480528
+C. Tangana,Juicy BAE,0.347933
+C. Tangana,L'haine,0.169843
+C. Tangana,La Mafia del Amor,0.131776
+C. Tangana,MÉNE,0.264427
+C. Tangana,NATHY PELUSO,0.429292
+C. Tangana,ROSALÍA & Rauw Alejandro,0.258749
+C. Tangana,Rels B,0.914299
+C. Tangana,Rusowsky,0.77598
+C. Tangana,Sen Senra,0.669169
+C. Tangana,TRISTÁN!,0.190892
+C. Tangana,pablopablo,0.222027
+CHAMELEO,DUDA BEAT,0.513775
+CHAMELEO,IZA,0.46446
+CHAMELEO,Jaloo,0.64418
+CHAMELEO,Linn da Quebrada,0.587721
+CHAMELEO,Pabllo Vittar,0.6577
+CHAMELEO,ROSA NEON,0.26411
+CHAMELEO,UANA,0.555166
+CHAMELEO,Urias,0.762827
+CHICA SOBRESALTO,Claudia Arenas,0.177059
+CHICA SOBRESALTO,Edurne,0.366563
+CHICA SOBRESALTO,La Bien Querida,0.389627
+CHICA SOBRESALTO,Leire MArtinez,0.483326
+CHICA SOBRESALTO,Mayo,0.322668
+CHICA SOBRESALTO,Natalia Lacunza,0.839893
+CHICA SOBRESALTO,Rigoberta Bandini,1.0
+CHICA SOBRESALTO,Samuraï,0.712121
+CHICA SOBRESALTO,Zahara,0.762292
+Camarón de la Isla,Diego El Cigala,0.653074
+Camarón de la Isla,Enrique Morente,0.903824
+Camarón de la Isla,Estrella Morente,0.781013
+Camarón de la Isla,Ketama,0.51768
+Camarón de la Isla,Lole Y Manuel,0.870683
+Camarón de la Isla,Manzanita,1.0
+Camarón de la Isla,Niña Pastori,0.644399
+Camarón de la Isla,Niño de Elche,0.271854
+Camarón de la Isla,Ojos de Brujo,0.526577
+Camarón de la Isla,Paco de Lucía,0.914166
+Camarón de la Isla,Pata Negra,0.70429
+Camarón de la Isla,Soleá Morente,0.326808
+Camarón de la Isla,Sílvia Pérez Cruz,0.258097
+Camarón de la Isla,Tomatito,0.502771
+Camarón de la Isla,Vicente Amigo,0.371265
+Cariño,Natalia Lacunza,0.34958
+Cariño,Rebe,0.348594
+Cariño,Rigoberta Bandini,0.37516
+Cariño,Samuraï,0.424391
+Cariño,Sen Senra,0.202994
+Cariño,Zahara,0.239837
+Carly Rae Jepsen,Caroline Polachek,0.461969
+Carly Rae Jepsen,Charli xcx,0.636359
+Carly Rae Jepsen,Jessie Ware,0.547284
+Carly Rae Jepsen,Kim Petras,0.686766
+Carly Rae Jepsen,Kylie Minogue,0.526008
+Carly Rae Jepsen,Madonna,0.474089
+Carly Rae Jepsen,Magdalena Bay,0.510736
+Carly Rae Jepsen,Olivia Rodrigo,0.370464
+Carly Rae Jepsen,Rebecca Black,1.0
+Carly Rae Jepsen,Rina Sawayama,0.763635
+Carly Rae Jepsen,Robyn,0.557706
+Carly Rae Jepsen,Rose Gray,0.581617
+Carly Rae Jepsen,Slayyyter,0.484707
+Carly Rae Jepsen,Taylor Swift,0.333359
+Carly Rae Jepsen,Tove Lo,0.866648
+Carly Rae Jepsen,Troye Sivan,0.878381
+Carolina Durante,Guitarricadelafuente,0.426429
+Carolina Durante,Jimena Amarillo,0.48598
+Carolina Durante,L'haine,0.123591
+Carolina Durante,Sen Senra,0.440489
+Carolina Durante,nusar3000,0.183741
+Caroline Polachek,Cecile Believe,0.41089
+Caroline Polachek,Charli xcx,0.60322
+Caroline Polachek,Eartheater,0.438899
+Caroline Polachek,Grimes,0.59256
+Caroline Polachek,Hyd,0.406942
+Caroline Polachek,Kim Petras,0.293716
+Caroline Polachek,Lorde,0.936172
+Caroline Polachek,Magdalena Bay,0.971787
+Caroline Polachek,Oklou,1.0
+Caroline Polachek,PinkPantheress,0.413545
+Caroline Polachek,ROSALÍA,0.544699
 Caroline Polachek,Ramona Lisa,1.0
-Caroline Polachek,Rina Sawayama,0.412077
-Caroline Polachek,Robyn,0.32274
-Caroline Polachek,Rose Gray,0.30186
-Caroline Polachek,Sky Ferreira,0.454087
-Caroline Polachek,Slayyyter,0.301255
-Caroline Polachek,Weyes Blood,0.478064
-Cazzu,NATHY PELUSO,0.597321
-Chappell Roan,Lorde,0.703395
+Caroline Polachek,Remy Bond,0.276711
+Caroline Polachek,Rina Sawayama,0.92623
+Caroline Polachek,Robyn,0.310766
+Caroline Polachek,Rose Gray,0.318979
+Caroline Polachek,Sky Ferreira,0.83659
+Caroline Polachek,Slayyyter,0.312862
+Caroline Polachek,Weyes Blood,0.923236
+Cazzu,Danna Paola,0.369148
+Cazzu,Emilia,0.507052
+Cazzu,Lali,0.671648
+Cazzu,Maria Becerra,1.0
+Cazzu,NATHY PELUSO,0.599323
+Cazzu,Nicki Nicole,0.657615
+Cazzu,Paloma Mami,0.408645
+Cazzu,Tini,0.381978
+Cazzu,Yeri MUA,0.448839
+Cecile Believe,Eartheater,0.682371
+Cecile Believe,Hyd,1.0
+Cecile Believe,Oklou,0.610644
+Cecile Believe,Remy Bond,0.211295
+Cecile Believe,Rose Gray,0.264263
+Chanel,CHICA SOBRESALTO,0.360839
+Chanel,Edurne,0.53628
+Chanel,Emilia,0.193925
+Chanel,Leire MArtinez,0.358336
+Chanel,Lola Indigo,0.699754
+Chanel,Luna Ki,0.586308
+Chanel,Rigoberta Bandini,0.561939
+Chanel,Ruslana,0.296559
+Chanel,Vicco,0.582974
+Chappell Roan,Gracie Abrams,0.462565
+Chappell Roan,Lorde,0.724708
+Chappell Roan,Marina,0.495129
+Chappell Roan,Melanie Martinez,0.377572
+Chappell Roan,Olivia Rodrigo,1.0
+Chappell Roan,Sabrina Carpenter,0.915295
+Chappell Roan,Taylor Swift,0.614411
+Chappell Roan,Troye Sivan,0.483101
+Charli xcx,Grimes,0.562946
+Charli xcx,Hyd,0.450188
+Charli xcx,Kim Petras,1.0
 Charli xcx,Lorde,1.0
-Charli xcx,Madonna,0.324449
-Cher,Madonna,0.405313
-Christina Aguilera,Madonna,0.439536
-Christina Aguilera,Shakira,0.681223
-Clarice Falcão,DUDA BEAT,0.370209
-Cruz Cafuné,Rusowsky,0.315156
-Cupido,Rusowsky,0.262579
-Cynthia Erivo,RAYE,0.320431
-DUDA BEAT,Gaby Amarantos,0.675547
-DUDA BEAT,Getúlio Abelha,0.456022
-DUDA BEAT,IZA,0.398972
-DUDA BEAT,Jaloo,0.923324
-DUDA BEAT,Johnny Hooker,0.477273
-DUDA BEAT,Karol Conká,0.42246
-DUDA BEAT,Letrux,0.571866
-DUDA BEAT,Liniker e os Caramelows,0.355473
-DUDA BEAT,Linn da Quebrada,0.580552
-DUDA BEAT,Luedji Luna,0.50156
-DUDA BEAT,MC Tha,0.809181
-DUDA BEAT,Marina Sena,0.799305
-DUDA BEAT,Pabllo Vittar,0.616536
-DUDA BEAT,ROSA NEON,0.381213
-DUDA BEAT,ROSALÍA,0.338032
-DUDA BEAT,UANA,0.390889
+Charli xcx,Madonna,0.321521
+Charli xcx,Magdalena Bay,0.6083
+Charli xcx,Marina,0.343762
+Charli xcx,Melanie Martinez,0.313967
+Charli xcx,PinkPantheress,0.77361
+Charli xcx,Rebecca Black,0.58621
+Charli xcx,Rina Sawayama,0.795329
+Charli xcx,Robyn,0.408993
+Charli xcx,Sky Ferreira,1.0
+Charli xcx,Slayyyter,0.862514
+Charli xcx,Tove Lo,0.635639
+Charli xcx,Troye Sivan,0.903753
+Cher,Christina Aguilera,0.286409
+Cher,Donna Summer,0.489149
+Cher,Jennifer Lopez,0.277427
+Cher,Kylie Minogue,0.495082
+Cher,Madonna,0.414245
+Cher,Melanie C,0.309367
+Cher,Paula Abdul,0.328099
+Christina Aguilera,Gwen Stefani,0.566701
+Christina Aguilera,Janet Jackson,0.60015
+Christina Aguilera,Jennifer Lopez,1.0
+Christina Aguilera,Jessie J,0.692982
+Christina Aguilera,Kylie Minogue,0.707239
+Christina Aguilera,Lady Gaga,0.506193
+Christina Aguilera,Madonna,0.631605
+Christina Aguilera,Mariah Carey,0.777245
+Christina Aguilera,Miley Cyrus,0.360653
+Christina Aguilera,Shakira,0.68398
+Christina Aguilera,Spice Girls,0.590885
+Clarice Falcão,DUDA BEAT,0.747128
+Clarice Falcão,Davi Sabbag,0.752157
+Clarice Falcão,Jaloo,0.704472
+Clarice Falcão,Letrux,0.740627
+Clarice Falcão,Linn da Quebrada,0.729993
+Clarice Falcão,MC Tha,0.81208
+Claudia Arenas,Edurne,0.161634
+Claudia Arenas,Leire MArtinez,0.164035
+Claudia Arenas,Luna Ki,0.440079
+Claudia Arenas,Pastora Soler,0.20028
+Claudia Arenas,Rigoberta Bandini,0.179432
+Claudia Arenas,Ruslana,1.0
+Claudia Arenas,Samuraï,0.394002
+Claudia Arenas,Vicco,0.22689
+Cruz Cafuné,Diego 900,0.574969
+Cruz Cafuné,Judeline,0.39555
+Cruz Cafuné,Juicy BAE,0.467753
+Cruz Cafuné,LABLACKIE,0.321951
+Cruz Cafuné,La Mafia del Amor,0.181018
+Cruz Cafuné,Rels B,1.0
+Cruz Cafuné,Rusowsky,0.314769
+Cruz Cafuné,Sen Senra,0.498104
+Cruz Cafuné,TRISTÁN!,0.130245
+Cruz Cafuné,pablopablo,0.129892
+Cynthia Erivo,FLO,0.177486
+Cynthia Erivo,Olivia Dean,0.351251
+Cynthia Erivo,RAYE,0.305497
+DUDA BEAT,Gaby Amarantos,1.0
+DUDA BEAT,Getúlio Abelha,0.675468
+DUDA BEAT,IZA,0.400178
+DUDA BEAT,Jaloo,0.943403
+DUDA BEAT,Johnny Hooker,0.741185
+DUDA BEAT,Karol Conká,0.445042
+DUDA BEAT,Letrux,0.624664
+DUDA BEAT,Liniker e os Caramelows,0.354984
+DUDA BEAT,Linn da Quebrada,0.603293
+DUDA BEAT,Lola Young,0.61249
+DUDA BEAT,Luedji Luna,0.669306
+DUDA BEAT,MC Tha,0.798884
+DUDA BEAT,Marina Sena,1.0
+DUDA BEAT,Pabllo Vittar,0.654685
+DUDA BEAT,ROSA NEON,0.67245
+DUDA BEAT,ROSALÍA,0.335615
+DUDA BEAT,Tove Lo,0.585538
+DUDA BEAT,UANA,0.69959
 DUDA BEAT,Urias,1.0
-Danna Paola,KAROL G,0.60287
-Danna Paola,NATHY PELUSO,0.492097
-Danna Paola,Shakira,0.581961
-Dannii Minogue,Madonna,0.414541
-Davi Sabbag,DUDA BEAT,0.494183
-Diego 900,Rusowsky,0.300607
-Diego El Cigala,Estrella Morente,0.330014
-Donna Summer,Madonna,0.350906
-Edurne,Natalia Lacunza,0.319961
+Danna Paola,Emilia,0.466986
+Danna Paola,Gloria Trevi,0.49327
+Danna Paola,Greeicy,0.316134
+Danna Paola,KAROL G,0.588951
+Danna Paola,Lali,0.369097
+Danna Paola,Lola Indigo,0.377821
+Danna Paola,NATHY PELUSO,0.474347
+Danna Paola,Paloma Mami,0.395506
+Danna Paola,Paty Cantú,0.725576
+Danna Paola,Paulina Rubio,0.576647
+Danna Paola,Selena Gomez,0.147308
+Danna Paola,Shakira,0.57502
+Danna Paola,Tini,0.426721
+Danna Paola,Yeri MUA,0.462803
+Dannii Minogue,Jessie Ware,0.414735
+Dannii Minogue,Kylie Minogue,1.0
+Dannii Minogue,Madonna,0.42601
+Dannii Minogue,Nicola Roberts,0.365717
+Dannii Minogue,Robyn,0.470592
+Dannii Minogue,Róisín Murphy,0.373574
+Dannii Minogue,Sophie Ellis-Bextor,0.792191
+Davi Sabbag,DUDA BEAT,0.504722
+Davi Sabbag,Emile Haynie,0.088776
+Davi Sabbag,Letrux,1.0
+Davi Sabbag,Marina Sena,0.781479
+Davi Sabbag,Troye Sivan,0.389922
+Diego 900,Judeline,0.16183
+Diego 900,Juicy BAE,0.690372
+Diego 900,L'haine,1.0
+Diego 900,Natalia Lacunza,0.222745
+Diego 900,Ralphie Choo,0.057485
+Diego 900,Rusowsky,0.305393
+Diego 900,Sen Senra,0.528875
+Diego 900,TRISTÁN!,0.320507
+Diego 900,nusar3000,0.28997
+Diego El Cigala,Enrique Morente,0.307968
+Diego El Cigala,Estrella Morente,0.352797
+Diego El Cigala,Ketama,0.428495
+Diego El Cigala,Lole Y Manuel,0.324503
+Diego El Cigala,Manzanita,0.215751
+Diego El Cigala,Miguel Poveda,0.149475
+Diego El Cigala,Niña Pastori,0.845406
+Diego El Cigala,Ojos de Brujo,0.503984
+Diego El Cigala,Paco de Lucía,0.339831
+Diego El Cigala,Pata Negra,0.562066
+Diego El Cigala,Tomatito,0.43165
+Diego El Cigala,Vicente Amigo,1.0
+Donna Summer,Janet Jackson,0.674322
+Donna Summer,Jessie Ware,0.479188
+Donna Summer,Kylie Minogue,0.49507
+Donna Summer,Madonna,0.39576
+Donna Summer,Paula Abdul,0.407201
+Eartheater,Grimes,0.695277
+Eartheater,Oklou,0.672627
+Eartheater,Ramona Lisa,0.360962
+Eartheater,Weyes Blood,0.530111
+Edurne,La Oreja de Van Gogh,0.570998
+Edurne,Leire MArtinez,0.559907
+Edurne,Lola Indigo,0.368639
+Edurne,Malú,0.92431
+Edurne,María Escarmiento,0.401739
+Edurne,Mayo,0.463981
+Edurne,Natalia Lacunza,0.555596
+Edurne,Pastora Soler,1.0
+Edurne,Rigoberta Bandini,0.567061
+Edurne,Samantha Hudson,0.379917
+Edurne,Vicco,0.31909
+Emile Haynie,Florence + the Machine,0.11776
 Emile Haynie,Lana Del Rey,1.0
-Emilia,KAROL G,0.562294
-Emilia,NATHY PELUSO,0.549953
-Enrique Iglesias,Shakira,0.481712
+Emile Haynie,Lykke Li,0.267995
+Emile Haynie,Marina & the Diamonds,0.195321
+Emile Haynie,Melanie Martinez,0.112203
+Emile Haynie,Zella Day,0.252119
+Emilia,KAROL G,0.588331
+Emilia,Lali,0.689935
+Emilia,Maria Becerra,1.0
+Emilia,NATHY PELUSO,0.533648
+Emilia,Natti Natasha,0.23028
+Emilia,Nicki Nicole,0.71391
+Emilia,Paloma Mami,0.38222
+Emilia,Tini,1.0
 Enrique Morente,Estrella Morente,1.0
-Estrella Morente,José Mercé,0.264559
-Estrella Morente,Ketama,0.276208
-Estrella Morente,Lole Y Manuel,0.864785
-Estrella Morente,Manzanita,0.292369
-Estrella Morente,Miguel Poveda,0.213851
-Estrella Morente,Niña Pastori,0.680738
-Estrella Morente,Niño de Elche,0.442129
-Estrella Morente,Ojos de Brujo,0.21866
-Estrella Morente,Paco de Lucía,0.492572
-Estrella Morente,Pastora Soler,0.20319
-Estrella Morente,Pata Negra,0.774813
-Estrella Morente,ROSALÍA,0.351498
-Estrella Morente,Soleá Morente,0.355305
-Estrella Morente,Sílvia Pérez Cruz,0.707079
-Estrella Morente,Tomatito,0.707049
-Estrella Morente,Vicente Amigo,0.618648
-FLO,RAYE,0.412792
-Feid,KAROL G,0.609337
-Fey,Shakira,0.556094
-Fiona Apple,Lana Del Rey,0.452081
-Florence + the Machine,Lana Del Rey,0.422859
-Florence + the Machine,Lorde,0.598538
-Gloria Trevi,Shakira,0.588121
-Gracie Abrams,Lorde,0.516957
-Greeicy,KAROL G,0.682144
-Guitarricadelafuente,Jimena Amarillo,0.241175
-Guitarricadelafuente,Judeline,0.664122
-Guitarricadelafuente,La Bien Querida,0.242457
-Guitarricadelafuente,La Maravillosa Orquesta del Alcohol,0.219523
-Guitarricadelafuente,Natalia Lacunza,0.542783
-Guitarricadelafuente,Pol Granch,0.265652
-Guitarricadelafuente,ROSALÍA,0.501814
-Guitarricadelafuente,Ralphie Choo,0.458495
-Guitarricadelafuente,Rigoberta Bandini,0.455648
-Guitarricadelafuente,Rusowsky,0.366057
-Guitarricadelafuente,Sen Senra,0.534444
-Guitarricadelafuente,TRISTÁN!,0.281308
-Guitarricadelafuente,Valeria Castro,0.338161
-Guitarricadelafuente,Zahara,0.315365
+Enrique Morente,Ketama,1.0
+Enrique Morente,Lole Y Manuel,1.0
+Enrique Morente,Manzanita,0.31072
+Enrique Morente,Niña Pastori,0.735765
+Enrique Morente,Niño de Elche,0.734541
+Enrique Morente,Ojos de Brujo,0.404521
+Enrique Morente,Paco de Lucía,0.28221
+Enrique Morente,Pata Negra,0.864219
+Enrique Morente,Soleá Morente,0.528649
+Enrique Morente,Sílvia Pérez Cruz,0.352614
+Enrique Morente,Tomatito,0.275052
+Enrique Morente,Vicente Amigo,0.220015
+Estrella Morente,José Mercé,0.266488
+Estrella Morente,Ketama,0.410642
+Estrella Morente,Lole Y Manuel,0.89418
+Estrella Morente,Manzanita,0.289931
+Estrella Morente,Miguel Poveda,0.208158
+Estrella Morente,Niña Pastori,1.0
+Estrella Morente,Niño de Elche,1.0
+Estrella Morente,Ojos de Brujo,0.517432
+Estrella Morente,Paco de Lucía,0.502326
+Estrella Morente,Pastora Soler,0.474572
+Estrella Morente,Pata Negra,1.0
+Estrella Morente,ROSALÍA,0.343142
+Estrella Morente,Soleá Morente,1.0
+Estrella Morente,Sílvia Pérez Cruz,1.0
+Estrella Morente,Tomatito,0.731769
+Estrella Morente,Vicente Amigo,0.641713
+FLO,Kehlani,0.725428
+FLO,Leigh-Anne,0.560287
+FLO,Madison Beer,0.41625
+FLO,Naomi Scott,0.538853
+FLO,RAYE,0.422629
+FLO,Sienna Spiro,0.412233
+FLO,Zara Larsson,0.635153
+Feid,J Balvin,0.651209
+Feid,KAROL G,0.611927
+Feid,La Cruz,0.300725
+Feid,Latin mafia,0.167184
+Feid,Maluma,0.48727
+Feid,Rauw Alejandro,0.851276
+Feid,Ryan Castro,1.0
+Fey,Gloria Trevi,0.609154
+Fey,Julieta Venegas,0.560924
+Fey,Leire MArtinez,0.482205
+Fey,Paty Cantú,0.591152
+Fey,Paulina Rubio,1.0
+Fey,Ricky Martin,0.515245
+Fey,Shakira,0.572945
+Fey,Thalía,0.579869
+Fiona Apple,Florence + the Machine,0.479583
+Fiona Apple,Lana Del Rey,0.57348
+Fiona Apple,Sky Ferreira,0.670821
+Florence + the Machine,Lana Del Rey,0.423205
+Florence + the Machine,Lorde,0.587304
+Florence + the Machine,Lykke Li,0.429935
+Florence + the Machine,Marina & the Diamonds,0.380233
+Gaby Amarantos,Jaloo,0.911018
+Gaby Amarantos,Johnny Hooker,0.45097
+Gaby Amarantos,Letrux,0.457508
+Gaby Amarantos,Linn da Quebrada,0.770247
+Gaby Amarantos,Luedji Luna,0.443087
+Gaby Amarantos,MC Tha,0.775359
+Gaby Amarantos,Marina Sena,0.685466
+Gaby Amarantos,Pabllo Vittar,0.929174
+Gaby Amarantos,Urias,0.991316
+Getúlio Abelha,Jaloo,1.0
+Getúlio Abelha,Letrux,0.587809
+Getúlio Abelha,Pabllo Vittar,0.340352
+Gloria Trevi,Paty Cantú,0.639936
+Gloria Trevi,Paulina Rubio,0.746051
+Gloria Trevi,Shakira,0.594217
+Gloria Trevi,Thalía,0.503609
+Gracie Abrams,Halsey,0.788365
+Gracie Abrams,Lorde,0.524063
+Gracie Abrams,Madison Beer,0.54673
+Gracie Abrams,Olivia Rodrigo,1.0
+Gracie Abrams,Sabrina Carpenter,0.690454
+Gracie Abrams,Sienna Spiro,0.571383
+Gracie Abrams,Suki Waterhouse,1.0
+Gracie Abrams,Tate McRae,0.843317
+Gracie Abrams,Taylor Swift,0.972838
+Greeicy,KAROL G,0.715209
+Greeicy,Maluma,0.256426
+Greeicy,Manuel Turizo,0.396368
+Greeicy,Natti Natasha,0.408081
+Greeicy,Tini,0.298889
+Grimes,M.I.A.,0.649448
+Grimes,Magdalena Bay,0.595995
+Grimes,Ramona Lisa,0.400343
+Grimes,Sky Ferreira,0.777114
+Guitarricadelafuente,Jimena Amarillo,0.442706
+Guitarricadelafuente,Judeline,0.679141
+Guitarricadelafuente,La Bien Querida,0.244922
+Guitarricadelafuente,La Maravillosa Orquesta del Alcohol,0.490812
+Guitarricadelafuente,Natalia Lacunza,0.535426
+Guitarricadelafuente,Pol Granch,0.942798
+Guitarricadelafuente,ROSALÍA,0.506733
+Guitarricadelafuente,ROSALÍA & Rauw Alejandro,0.359462
+Guitarricadelafuente,Ralphie Choo,1.0
+Guitarricadelafuente,Rigoberta Bandini,0.540645
+Guitarricadelafuente,Rusowsky,0.355127
+Guitarricadelafuente,Sen Senra,0.661884
+Guitarricadelafuente,TRISTÁN!,0.304144
+Guitarricadelafuente,Valeria Castro,0.617487
+Guitarricadelafuente,Zahara,0.467299
+Guitarricadelafuente,nusar3000,0.207293
 Guitarricadelafuente,pablopablo,1.0
-Gwen Stefani,Madonna,0.374335
-HAIM,Lorde,0.640245
-Halsey,Lorde,0.55982
-Ivete Sangalo,Shakira,0.492186
-J Balvin,KAROL G,0.738204
-Jade,RAYE,0.430435
-Janet Jackson,Madonna,0.592844
-Jennifer Lopez,Madonna,0.35557
-Jennifer Lopez,Shakira,0.743189
-Jessie J,RAYE,0.309794
-Jessie Ware,Madonna,0.342648
-Jessie Ware,RAYE,0.360252
-Juanes,Shakira,0.52015
-Judeline,Juicy BAE,0.720981
-Judeline,La Zowi,0.529419
-Judeline,Latin mafia,0.430777
+Gwen Stefani,Janet Jackson,0.411884
+Gwen Stefani,Jennifer Lopez,0.582472
+Gwen Stefani,Kylie Minogue,0.5395
+Gwen Stefani,Lady Gaga,0.611598
+Gwen Stefani,Madonna,0.574405
+HAIM,Lorde,0.65357
+Halsey,Lola Young,0.634435
+Halsey,Lorde,0.726433
+Halsey,Madison Beer,0.688696
+Halsey,Marina,0.613653
+Halsey,Marina & the Diamonds,0.297717
+Halsey,Melanie Martinez,0.735828
+Halsey,Miley Cyrus,0.781425
+Halsey,RAYE & 070 Shake,0.259416
+Halsey,Selena Gomez,0.625223
+Halsey,Taylor Swift,0.321476
+Halsey,Tove Lo,0.972494
+Halsey,Troye Sivan,0.657867
+Halsey,Zella Day,0.627966
+Hyd,Kim Petras,0.377355
+Hyd,Oklou,0.441229
+Hyd,Robyn,0.388338
+Hyd,Sky Ferreira,0.537497
+IZA,Karol Conká,0.491107
+IZA,Pabllo Vittar,0.687145
+IZA,ROSA NEON,0.273582
+IZA,Urias,0.434871
+Isabella Lovestory,La Goony Chonga,0.913394
+Isabella Lovestory,Metrika,0.231471
+Isabella Lovestory,Ms Nina,1.0
+Isabella Lovestory,Paloma Mami,0.362162
+Isabella Lovestory,Six Sex,0.929344
+Isabella Lovestory,Soto Asa,0.202074
+Isabella Lovestory,TOMASA DEL REAL,0.89471
+Isabella Lovestory,Taichu,0.654168
+Isabella Lovestory,Tokischa,0.373862
+Isabella Lovestory,Yeri MUA,0.201333
+Ivete Sangalo,IZA,0.342872
+Ivete Sangalo,Shakira,0.479579
+J Balvin,KAROL G,0.763837
+J Balvin,La Cruz,0.30419
+J Balvin,Maluma,1.0
+J Balvin,Manuel Turizo,0.479455
+J Balvin,Natti Natasha,0.562991
+J Balvin,Rauw Alejandro,0.560676
+J Balvin,Ryan Castro,0.770754
+Jade,Kim Petras,0.533761
+Jade,Lola Young,0.549485
+Jade,Mabel,0.701337
+Jade,Madison Beer,0.788711
+Jade,Marina,0.472721
+Jade,RAYE,1.0
+Jade,Rebecca Black,0.557803
+Jade,Rina Sawayama,0.725423
+Jaloo,Johnny Hooker,1.0
+Jaloo,Karol Conká,0.383702
+Jaloo,Letrux,0.863076
+Jaloo,Liniker e os Caramelows,0.323754
+Jaloo,Linn da Quebrada,0.963777
+Jaloo,MC Tha,1.0
+Jaloo,Marina Sena,0.481528
+Jaloo,Pabllo Vittar,0.509163
+Jaloo,ROSA NEON,0.513944
+Jaloo,Urias,0.821153
+Janet Jackson,Jessie Ware,0.471081
+Janet Jackson,Kylie Minogue,0.697774
+Janet Jackson,Madonna,0.747382
+Janet Jackson,Mariah Carey,1.0
+Janet Jackson,Naomi Scott,0.41006
+Janet Jackson,Paula Abdul,0.618475
+Jennifer Lopez,Jessie J,0.570588
+Jennifer Lopez,Kylie Minogue,0.669416
+Jennifer Lopez,Madonna,0.351898
+Jennifer Lopez,Mariah Carey,0.56933
+Jennifer Lopez,Melanie C,0.579675
+Jennifer Lopez,Shakira,0.733432
+Jennifer Lopez,Thalía,0.65813
+Jessie J,Leigh-Anne,0.179719
+Jessie J,Lola Young,0.578994
+Jessie J,RAYE,0.299498
+Jessie Ware,Kylie Minogue,0.786003
+Jessie Ware,Lola Young,0.627092
+Jessie Ware,Lykke Li,0.493073
+Jessie Ware,Madonna,0.602963
+Jessie Ware,Melanie C,0.444448
+Jessie Ware,RAYE,0.530154
+Jessie Ware,Rina Sawayama,0.837044
+Jessie Ware,Robyn,1.0
+Jessie Ware,Rose Gray,0.439639
+Jessie Ware,Róisín Murphy,0.622649
+Jessie Ware,Sophie Ellis-Bextor,0.563744
+Jessie Ware,Tove Lo,0.502975
+Jimena Amarillo,Judeline,0.501217
+Jimena Amarillo,Juicy BAE,0.374238
+Jimena Amarillo,Rigoberta Bandini,0.391338
+Jimena Amarillo,Sen Senra,0.421975
+Jimena Amarillo,nusar3000,0.188438
+Johnny Hooker,Letrux,0.724718
+Johnny Hooker,Liniker e os Caramelows,0.967454
+Johnny Hooker,Linn da Quebrada,0.562326
+Johnny Hooker,Luedji Luna,0.544101
+Johnny Hooker,MC Tha,0.819507
+Johnny Hooker,Urias,0.567465
+José Mercé,Miguel Poveda,0.761665
+Juanes,Julieta Venegas,0.699967
+Juanes,Ricky Martin,0.550787
+Juanes,Shakira,0.53846
+Judeline,Juicy BAE,0.73636
+Judeline,L'haine,0.197068
+Judeline,LABLACKIE,0.339224
+Judeline,La Zowi,0.518698
+Judeline,Latin mafia,0.426479
+Judeline,María Escarmiento,0.858298
+Judeline,Metrika,0.406923
 Judeline,NATHY PELUSO,1.0
-Judeline,Natalia Lacunza,0.604559
-Judeline,Paloma Mami,0.417281
+Judeline,Natalia Lacunza,0.615277
+Judeline,Paloma Mami,0.453398
+Judeline,Pol Granch,0.575378
 Judeline,ROSALÍA,1.0
-Judeline,Rigoberta Bandini,0.385738
+Judeline,ROSALÍA & Rauw Alejandro,0.568025
+Judeline,Ralphie Choo,0.096989
+Judeline,Rebe,0.56261
+Judeline,Rigoberta Bandini,0.392358
 Judeline,Rusowsky,1.0
-Judeline,Sen Senra,0.741326
-Judeline,TRISTÁN!,0.556002
-Judeline,nusar3000,0.565476
-Judeline,pablopablo,0.585588
-Juicy BAE,Natalia Lacunza,0.376968
-Juicy BAE,Rusowsky,0.349785
-Julieta Venegas,Shakira,0.654371
-KAROL G,La Cruz,0.537379
-KAROL G,Maluma,0.717439
-KAROL G,Manuel Turizo,0.514556
-KAROL G,Maria Becerra,0.601958
-KAROL G,Natti Natasha,0.810745
-KAROL G,Ovy On The Drums,0.450572
-KAROL G,Paloma Mami,0.533239
-KAROL G,ROSALÍA,0.489481
-KAROL G,Rauw Alejandro,0.583448
-KAROL G,Ryan Castro,0.618218
-KAROL G,Shakira,0.708284
-KAROL G,Tini,0.513564
-Kehlani,RAYE,0.315325
-Kim Petras,Madonna,0.356759
+Judeline,Samantha Hudson,0.500477
+Judeline,Sen Senra,0.75843
+Judeline,Soto Asa,0.22692
+Judeline,TRISTÁN!,0.585372
+Judeline,Valeria Castro,0.34866
+Judeline,nusar3000,0.876718
+Judeline,pablopablo,0.601561
+Juicy BAE,L'haine,1.0
+Juicy BAE,LABLACKIE,0.626286
+Juicy BAE,La Zowi,0.488461
+Juicy BAE,Metrika,0.43682
+Juicy BAE,Natalia Lacunza,0.387381
+Juicy BAE,Rusowsky,0.3643
+Juicy BAE,Sen Senra,0.282908
+Juicy BAE,Soto Asa,0.408699
+Juicy BAE,TRISTÁN!,0.194878
+Juicy BAE,nusar3000,0.49159
+Julieta Venegas,La Oreja de Van Gogh,0.709308
+Julieta Venegas,Paty Cantú,0.62112
+Julieta Venegas,Paulina Rubio,0.75748
+Julieta Venegas,Shakira,0.676188
+KAROL G,La Cruz,1.0
+KAROL G,Lola Indigo,0.460016
+KAROL G,Maluma,0.719876
+KAROL G,Manuel Turizo,0.528665
+KAROL G,Maria Becerra,0.596746
+KAROL G,Natti Natasha,0.830813
+KAROL G,Paloma Mami,0.543551
+KAROL G,ROSALÍA,0.502461
+KAROL G,Rauw Alejandro,0.604385
+KAROL G,Ryan Castro,0.589238
+KAROL G,Shakira,0.743123
+KAROL G,Tini,0.524221
+KAROL G,Tokischa,0.357948
+Karol Conká,Linn da Quebrada,0.590959
+Karol Conká,MC Tha,0.40697
+Kehlani,RAYE,0.322285
+Ketama,Lole Y Manuel,0.289839
+Ketama,Manzanita,0.322525
+Ketama,Niña Pastori,0.657786
+Ketama,Niño de Elche,0.240344
+Ketama,Ojos de Brujo,0.517148
+Ketama,Paco de Lucía,0.339194
+Ketama,Pata Negra,0.975808
+Ketama,Tomatito,0.40797
+Ketama,Vicente Amigo,0.304936
+Kim Petras,Lady Gaga,0.540071
+Kim Petras,Madonna,0.346908
+Kim Petras,Marina,0.316601
+Kim Petras,Melanie Martinez,0.316765
+Kim Petras,PinkPantheress,0.441334
+Kim Petras,Rebecca Black,0.980589
+Kim Petras,Rina Sawayama,0.952906
+Kim Petras,Robyn,0.437947
+Kim Petras,Rose Gray,0.739335
+Kim Petras,Sky Ferreira,0.727597
+Kim Petras,Slayyyter,1.0
+Kim Petras,Tove Lo,0.958445
+Kim Petras,Troye Sivan,0.850386
+Kim Petras,Zara Larsson,0.619456
+Kylie Minogue,Lady Gaga,0.68812
+Kylie Minogue,Lily Allen,0.70413
 Kylie Minogue,Madonna,1.0
-La Oreja de Van Gogh,Shakira,0.511778
-Lady Gaga,Madonna,0.423756
-Lali,NATHY PELUSO,0.739684
-Lana Del Rey,Lorde,0.739076
-Lana Del Rey,Madison Beer,0.36758
-Lana Del Rey,Marina,0.452349
-Lana Del Rey,Marina & the Diamonds,0.598239
-Lana Del Rey,Mazzy Star,0.35551
-Lana Del Rey,Melanie Martinez,0.604441
-Lana Del Rey,Olivia Rodrigo,0.395495
-Lana Del Rey,ROSALÍA,0.408568
-Lana Del Rey,Remy Bond,0.372043
-Lana Del Rey,Saint Avangeline,0.592443
-Lana Del Rey,Sky Ferreira,0.471567
-Lana Del Rey,Suki Waterhouse,0.359877
-Lana Del Rey,Taylor Swift,0.410336
-Lana Del Rey,Troye Sivan,0.377767
-Lana Del Rey,Zella Day,0.427666
-Latin mafia,Rusowsky,0.713248
-Laura Pausini,Shakira,0.53948
-Leigh-Anne,RAYE,0.498403
-Lola Indigo,NATHY PELUSO,0.367293
-Lola Indigo,Natalia Lacunza,0.331575
-Lola Young,RAYE,0.353872
-Lorde,Marina,0.542273
-Lorde,Marina & the Diamonds,0.551
-Lorde,Olivia Rodrigo,0.519329
-Lorde,ROSALÍA,0.67042
-Lorde,Robyn,0.505367
-Lorde,Sky Ferreira,0.920102
-Lorde,Slayyyter,0.534923
-Lorde,Taylor Swift,0.545671
-Lorde,Tove Lo,0.53721
-Lorde,Troye Sivan,0.825435
-Luna Ki,Natalia Lacunza,0.282793
-Mabel,RAYE,0.302205
-Madison Beer,RAYE,0.338793
-Madonna,Mariah Carey,0.383336
-Madonna,Melanie C,0.388611
-Madonna,Miley Cyrus,0.370711
-Madonna,Paula Abdul,0.376438
-Madonna,ROSALÍA,0.358031
-Madonna,Robyn,0.428004
-Madonna,Spice Girls,0.343767
-Malú,Natalia Lacunza,0.30227
-Maria Becerra,NATHY PELUSO,0.510347
-Mayo,Natalia Lacunza,0.284909
-MÉNE,Rusowsky,0.464812
-NATHY PELUSO,Nicki Nicole,0.46262
-NATHY PELUSO,Paco Amoroso,0.457128
-NATHY PELUSO,Paloma Mami,0.568733
-NATHY PELUSO,ROSALÍA,0.80333
-NATHY PELUSO,ROSALÍA & Rauw Alejandro,0.37898
-NATHY PELUSO,Rigoberta Bandini,0.380138
-NATHY PELUSO,Rusowsky,0.503147
-NATHY PELUSO,Sen Senra,0.434494
-Naomi Scott,RAYE,0.304464
-Natalia Lacunza,ROSALÍA,0.419554
-Natalia Lacunza,Rigoberta Bandini,0.471766
-Natalia Lacunza,Samuraï,0.631473
-Natalia Lacunza,Sen Senra,0.357957
-Natalia Lacunza,Zahara,0.402064
-Natalia Lacunza,pablopablo,0.388192
-Olivia Dean,RAYE,0.538094
-Paty Cantú,Shakira,0.478894
+Kylie Minogue,Mariah Carey,0.457155
+Kylie Minogue,Melanie C,0.454364
+Kylie Minogue,Robyn,0.65924
+Kylie Minogue,Robyn & La Bagatelle Magique,0.45158
+Kylie Minogue,Róisín Murphy,0.383303
+Kylie Minogue,Röyksopp & Robyn,0.228986
+Kylie Minogue,Sophie Ellis-Bextor,1.0
+Kylie Minogue,Spice Girls,0.33628
+L'haine,Rels B,0.094231
+L'haine,Rusowsky,0.268128
+L'haine,Sen Senra,0.370951
+L'haine,nusar3000,0.213485
+LABLACKIE,Natalia Lacunza,0.191393
+LABLACKIE,Rels B,0.176874
+LABLACKIE,Soto Asa,0.407955
+La Bien Querida,Rigoberta Bandini,0.941671
+La Bien Querida,Zahara,0.858422
+La Bien Querida,pablopablo,0.199143
+La Cruz,Lola Indigo,0.545196
+La Cruz,Maluma,0.407394
+La Cruz,Manuel Turizo,0.407214
+La Cruz,Maria Becerra,0.396127
+La Cruz,Natti Natasha,0.483131
+La Cruz,Paloma Mami,0.421607
+La Cruz,Rauw Alejandro,0.350615
+La Cruz,Tokischa,0.513472
+La Cruz,Yeri MUA,0.324307
+La Goony Chonga,La Zowi,0.85668
+La Goony Chonga,María Escarmiento,0.277286
+La Goony Chonga,Metrika,0.156043
+La Goony Chonga,Ms Nina,1.0
+La Goony Chonga,Paloma Mami,0.19094
+La Goony Chonga,Six Sex,0.219603
+La Goony Chonga,Soto Asa,0.546955
+La Goony Chonga,TOMASA DEL REAL,0.615517
+La Goony Chonga,Taichu,0.344578
+La Mafia del Amor,Metrika,0.781163
+La Mafia del Amor,Rusowsky,0.127174
+La Mafia del Amor,Soto Asa,1.0
+La Maravillosa Orquesta del Alcohol,Sílvia Pérez Cruz,0.090312
+La Oreja de Van Gogh,Laura Pausini,0.484754
+La Oreja de Van Gogh,Leire MArtinez,1.0
+La Oreja de Van Gogh,Malú,0.834772
+La Oreja de Van Gogh,María Escarmiento,0.390383
+La Oreja de Van Gogh,Paulina Rubio,0.487728
+La Oreja de Van Gogh,Rigoberta Bandini,0.399178
+La Oreja de Van Gogh,Shakira,0.53941
+La Oreja de Van Gogh,Vicco,0.294503
+La Zowi,LABLACKIE,1.0
+La Zowi,María Escarmiento,0.421138
+La Zowi,Metrika,0.971325
+La Zowi,Paloma Mami,0.31102
+La Zowi,ROSALÍA & Rauw Alejandro,0.153357
+La Zowi,Soto Asa,1.0
+La Zowi,Taichu,0.587292
+Lady Gaga,Madonna,0.945815
+Lady Gaga,Marina,0.623339
+Lady Gaga,Marina & the Diamonds,0.541162
+Lady Gaga,Miley Cyrus,0.978259
+Lady Gaga,Rina Sawayama,0.633705
+Lady Gaga,Slayyyter,0.525249
+Lady Gaga,Tove Lo,0.527466
+Lali,Maria Becerra,0.906801
+Lali,NATHY PELUSO,0.732717
+Lali,Nicki Nicole,0.336378
+Lali,Tini,0.71224
+Lana Del Rey,Lorde,0.757157
+Lana Del Rey,Madison Beer,0.364731
+Lana Del Rey,Madonna,0.35084
+Lana Del Rey,Marina,0.450704
+Lana Del Rey,Marina & the Diamonds,0.581592
+Lana Del Rey,Melanie Martinez,0.595548
+Lana Del Rey,Olivia Rodrigo,0.371907
+Lana Del Rey,ROSALÍA,0.408153
+Lana Del Rey,Remy Bond,1.0
+Lana Del Rey,Saint Avangeline,0.834782
+Lana Del Rey,Sky Ferreira,0.572249
+Lana Del Rey,Suki Waterhouse,0.54123
+Lana Del Rey,Taylor Swift,0.422328
+Lana Del Rey,Troye Sivan,0.374161
+Lana Del Rey,Weyes Blood,0.413244
+Lana Del Rey,Zella Day,0.657124
+Latin mafia,MÉNE,0.775001
+Latin mafia,Rauw Alejandro,0.420054
+Latin mafia,Rusowsky,0.71085
+Laura Pausini,Paulina Rubio,0.5278
+Laura Pausini,Shakira,0.544763
+Laura Pausini,Thalía,0.730585
+Leigh-Anne,Lola Young,0.58278
+Leigh-Anne,Mabel,0.477906
+Leigh-Anne,Madison Beer,0.422646
+Leigh-Anne,Naomi Scott,0.603755
+Leigh-Anne,RAYE,0.519787
+Leire MArtinez,Luna Ki,0.443099
+Leire MArtinez,Malú,0.427348
+Leire MArtinez,Mayo,0.549224
+Leire MArtinez,Paulina Rubio,0.303338
+Leire MArtinez,Rigoberta Bandini,0.52232
+Leire MArtinez,Samuraï,0.297257
+Leire MArtinez,Vicco,0.589321
+Letrux,Liniker e os Caramelows,0.299601
+Letrux,Linn da Quebrada,0.714142
+Letrux,Luedji Luna,0.64383
+Letrux,MC Tha,0.67675
+Letrux,Urias,0.325783
+Lily Allen,Lola Young,0.845249
+Lily Allen,Lykke Li,0.688104
+Lily Allen,Marina,0.711984
+Lily Allen,Marina & the Diamonds,0.656416
+Lily Allen,Nicola Roberts,0.801143
+Lily Allen,Robyn,1.0
+Lily Allen,Rose Gray,0.629123
+Lily Allen,Sophie Ellis-Bextor,0.768198
+Lily Allen,Tove Lo,0.775981
+Liniker e os Caramelows,Linn da Quebrada,0.500919
+Liniker e os Caramelows,Luedji Luna,0.862308
+Liniker e os Caramelows,MC Tha,0.415896
+Liniker e os Caramelows,Marina Sena,0.35003
+Linn da Quebrada,Luedji Luna,0.695291
+Linn da Quebrada,MC Tha,1.0
+Linn da Quebrada,Urias,0.806166
+Lola Indigo,Luna Ki,0.496829
+Lola Indigo,Mafalda Cardenal,0.389818
+Lola Indigo,Malú,0.647646
+Lola Indigo,María Escarmiento,0.528503
+Lola Indigo,Mayo,0.678575
+Lola Indigo,NATHY PELUSO,0.370774
+Lola Indigo,Natalia Lacunza,0.390227
+Lola Indigo,Pol Granch,0.408064
+Lola Indigo,Samantha Hudson,0.486003
+Lola Indigo,Samuraï,0.491594
+Lola Indigo,Tini,0.312413
+Lola Indigo,Vicco,0.743686
+Lola Young,Lorde,0.610544
+Lola Young,Naomi Scott,0.541321
+Lola Young,Olivia Dean,0.776671
+Lola Young,RAYE,1.0
+Lola Young,Tove Lo,0.574552
+Lole Y Manuel,Manzanita,0.347369
+Lole Y Manuel,Niña Pastori,0.701287
+Lole Y Manuel,Niño de Elche,0.374335
+Lole Y Manuel,Ojos de Brujo,0.456572
+Lole Y Manuel,Paco de Lucía,0.353043
+Lole Y Manuel,Pata Negra,0.981567
+Lole Y Manuel,Sílvia Pérez Cruz,0.365561
+Lole Y Manuel,Tomatito,0.260468
+Lole Y Manuel,Vicente Amigo,0.288614
+Lorde,Lykke Li,0.439431
+Lorde,Marina,0.549811
+Lorde,Marina & the Diamonds,0.560334
+Lorde,Melanie Martinez,0.330129
+Lorde,Olivia Rodrigo,0.541286
+Lorde,ROSALÍA,0.605995
+Lorde,Remy Bond,0.294857
+Lorde,Rina Sawayama,0.589457
+Lorde,Robyn,0.497433
+Lorde,Sky Ferreira,0.932937
+Lorde,Slayyyter,0.52498
+Lorde,Suki Waterhouse,0.555564
+Lorde,Taylor Swift,0.556243
+Lorde,Tove Lo,0.541715
+Lorde,Troye Sivan,0.797652
+Luedji Luna,MC Tha,0.663638
+Luedji Luna,Marina Sena,0.366688
+Luedji Luna,UANA,0.676439
+Luna Ki,Mayo,0.740234
+Luna Ki,Natalia Lacunza,0.441796
+Luna Ki,ROSALÍA & Rauw Alejandro,0.108031
+Luna Ki,Rebe,0.109317
+Luna Ki,Rigoberta Bandini,0.677867
+Luna Ki,Samantha Hudson,0.919793
+Luna Ki,Samuraï,0.40748
+Luna Ki,Soleá Morente,0.375349
+Luna Ki,Vicco,0.526932
+Lykke Li,Marina & the Diamonds,0.428567
+Lykke Li,Robyn,1.0
+Lykke Li,Röyksopp & Robyn,0.240783
+Lykke Li,Sky Ferreira,0.415647
+Lykke Li,Tove Lo,0.834929
+M.I.A.,Madonna,0.431944
+M.I.A.,Robyn,0.680879
+M.I.A.,Robyn & La Bagatelle Magique,0.230948
+M.I.A.,Róisín Murphy,0.477821
+M.I.A.,Sky Ferreira,0.443322
+MC Tha,Pabllo Vittar,0.348518
+MC Tha,UANA,0.759836
+MC Tha,Urias,0.582533
+Mabel,RAYE,0.301415
+Mabel,Zara Larsson,0.924674
+Madison Beer,Melanie Martinez,0.500945
+Madison Beer,Olivia Rodrigo,0.472517
+Madison Beer,RAYE,0.438921
+Madison Beer,RAYE & 070 Shake,0.305657
+Madison Beer,Remy Bond,0.232163
+Madison Beer,Sabrina Carpenter,0.940901
+Madison Beer,Sienna Spiro,0.453259
+Madison Beer,Tate McRae,1.0
+Madison Beer,Taylor Swift,0.316523
+Madison Beer,Zara Larsson,0.8073
+Madonna,Mariah Carey,0.436886
+Madonna,Melanie C,0.358706
+Madonna,Miley Cyrus,0.38056
+Madonna,Paula Abdul,0.384104
+Madonna,ROSALÍA,0.349284
+Madonna,Robyn,0.575587
+Madonna,Robyn & La Bagatelle Magique,0.195463
+Madonna,Róisín Murphy,0.268752
+Madonna,Sophie Ellis-Bextor,0.305744
+Madonna,Spice Girls,0.346395
+Madonna,Troye Sivan,0.611835
+Mafalda Cardenal,Samuraï,1.0
+Mafalda Cardenal,Valeria Castro,0.449413
+Mafalda Cardenal,Vicco,0.377466
+Magdalena Bay,Rebecca Black,0.504469
+Magdalena Bay,Rina Sawayama,0.482712
+Magdalena Bay,Slayyyter,0.471801
+Maluma,Manuel Turizo,0.596983
+Maluma,Natti Natasha,0.51324
+Maluma,Ryan Castro,0.539549
+Malú,Natalia Lacunza,0.302595
+Malú,Niña Pastori,0.513639
+Malú,Pastora Soler,0.92378
+Malú,Rigoberta Bandini,0.826879
+Malú,Vicco,0.679196
+Manuel Turizo,Natti Natasha,0.451394
+Manuel Turizo,Ryan Castro,0.399569
+Manzanita,Niña Pastori,0.168932
+Manzanita,Paco de Lucía,0.245947
+Manzanita,Pata Negra,0.552436
+Maria Becerra,NATHY PELUSO,0.497123
+Maria Becerra,Natti Natasha,0.50268
+Maria Becerra,Nicki Nicole,1.0
+Maria Becerra,Paloma Mami,0.402491
+Maria Becerra,Tini,0.913436
+Marina,Marina & the Diamonds,1.0
+Marina,Melanie Martinez,0.548946
+Marina,Remy Bond,0.218791
+Marina,Rina Sawayama,0.749724
+Marina,Rose Gray,0.331711
+Marina,Sky Ferreira,0.579821
+Marina,Tove Lo,0.414456
+Marina,Zella Day,0.694929
+Marina & the Diamonds,Melanie Martinez,0.403952
+Marina & the Diamonds,Sky Ferreira,0.526375
+Marina & the Diamonds,Tove Lo,0.367668
+Marina & the Diamonds,Zella Day,0.697274
+Marina Sena,MC Tha,0.477512
+Marina Sena,Urias,0.925874
+María Escarmiento,Metrika,0.628852
+María Escarmiento,Ms Nina,0.373356
+María Escarmiento,ROSALÍA,0.267796
+María Escarmiento,Rigoberta Bandini,0.50786
+María Escarmiento,Rusowsky,0.582514
+María Escarmiento,Six Sex,0.627824
+María Escarmiento,Taichu,0.354445
+María Escarmiento,Vicco,0.354699
+Mayo,Natalia Lacunza,0.467131
+Mayo,Rigoberta Bandini,0.332648
+Mayo,Vicco,0.321928
+Melanie C,Sophie Ellis-Bextor,0.598059
+Melanie C,Spice Girls,0.956279
+Melanie Martinez,Sabrina Carpenter,0.319043
+Metrika,Six Sex,0.433959
+Metrika,Soto Asa,0.533112
+Metrika,Taichu,0.281617
+Metrika,Tokischa,0.372247
+Metrika,Yeri MUA,0.479541
+Metrika,nusar3000,0.246454
+Miguel Poveda,Niño de Elche,0.093582
+Miley Cyrus,Selena Gomez,0.502053
+Miley Cyrus,Tove Lo,0.673607
+Ms Nina,Paloma Mami,0.160359
+Ms Nina,Six Sex,0.586937
+Ms Nina,Soto Asa,0.188506
+Ms Nina,TOMASA DEL REAL,1.0
+Ms Nina,Taichu,0.351261
+Ms Nina,Tokischa,0.483836
+Ms Nina,Yeri MUA,0.3007
+MÉNE,Rels B,0.321722
+MÉNE,Rusowsky,0.64066
+MÉNE,Sen Senra,0.937262
+NATHY PELUSO,Nicki Nicole,0.430359
+NATHY PELUSO,Paco Amoroso,0.478144
+NATHY PELUSO,Paloma Mami,0.572933
+NATHY PELUSO,ROSALÍA,0.798538
+NATHY PELUSO,ROSALÍA & Rauw Alejandro,0.421237
+NATHY PELUSO,Rigoberta Bandini,0.374
+NATHY PELUSO,Rusowsky,0.502276
+NATHY PELUSO,Sen Senra,0.431231
+Naomi Scott,RAYE,0.440276
+Naomi Scott,Rebecca Black,0.467509
+Naomi Scott,Robyn,0.414607
+Natalia Lacunza,Pol Granch,1.0
+Natalia Lacunza,ROSALÍA,0.421325
+Natalia Lacunza,ROSALÍA & Rauw Alejandro,0.120347
+Natalia Lacunza,Rigoberta Bandini,0.546769
+Natalia Lacunza,Samantha Hudson,0.707882
+Natalia Lacunza,Samuraï,0.659983
+Natalia Lacunza,Sen Senra,0.441682
+Natalia Lacunza,Soleá Morente,0.400461
+Natalia Lacunza,TRISTÁN!,0.15953
+Natalia Lacunza,Valeria Castro,0.465993
+Natalia Lacunza,Zahara,0.621836
+Natalia Lacunza,pablopablo,0.400871
+Nicki Nicole,Tini,0.324663
+Nicola Roberts,Robyn,0.421645
+Nicola Roberts,Robyn & La Bagatelle Magique,0.188498
+Nicola Roberts,Sophie Ellis-Bextor,0.469761
+Niña Pastori,Niño de Elche,0.223705
+Niña Pastori,Ojos de Brujo,0.397792
+Niña Pastori,Paco de Lucía,0.494858
+Niña Pastori,Pata Negra,0.374723
+Niña Pastori,Soleá Morente,0.319788
+Niña Pastori,Sílvia Pérez Cruz,0.316201
+Niña Pastori,Tomatito,0.192925
+Niña Pastori,Vicente Amigo,0.671222
+Niño de Elche,Paco de Lucía,0.19122
+Niño de Elche,Pata Negra,0.27916
+Niño de Elche,ROSALÍA,0.126366
+Niño de Elche,Soleá Morente,0.126522
+Niño de Elche,Sílvia Pérez Cruz,0.342971
+Ojos de Brujo,Paco de Lucía,0.576697
+Ojos de Brujo,Pata Negra,0.750113
+Ojos de Brujo,Tomatito,0.646131
+Ojos de Brujo,Vicente Amigo,0.400165
+Oklou,Remy Bond,0.206414
+Oklou,Weyes Blood,0.428793
+Olivia Dean,RAYE,0.785429
+Olivia Dean,RAYE & 070 Shake,0.261487
+Olivia Dean,Sienna Spiro,1.0
+Olivia Rodrigo,Sabrina Carpenter,0.908131
+Olivia Rodrigo,Tate McRae,0.417909
+Olivia Rodrigo,Taylor Swift,0.949612
+Olivia Rodrigo,Troye Sivan,0.578704
+Pabllo Vittar,Urias,0.875783
+Paco de Lucía,Pata Negra,0.291088
+Paco de Lucía,Sílvia Pérez Cruz,0.244066
+Paco de Lucía,Tomatito,0.984286
+Paco de Lucía,Vicente Amigo,1.0
+Paloma Mami,Rauw Alejandro,0.319941
+Paloma Mami,TOMASA DEL REAL,0.161086
+Paloma Mami,Taichu,0.362822
+Paloma Mami,Tini,0.2203
+Paloma Mami,Tokischa,0.331819
+Pastora Soler,Soleá Morente,0.335786
+Pastora Soler,Vicco,0.444595
+Pata Negra,Sílvia Pérez Cruz,0.262057
+Pata Negra,Tomatito,0.30327
+Pata Negra,Vicente Amigo,0.331106
+Paty Cantú,Paulina Rubio,0.731334
+Paty Cantú,Shakira,0.493013
+Paulina Rubio,Ricky Martin,0.63959
 Paulina Rubio,Shakira,1.0
-RAYE,RAYE & 070 Shake,0.475132
-RAYE,ROSALÍA,0.420326
-RAYE,Sienna Spiro,0.356449
-RAYE,Zara Larsson,0.470069
-ROSALÍA,Rusowsky,0.362617
-ROSALÍA,Shakira,0.417633
-Rebe,Rusowsky,0.284829
-Rels B,Rusowsky,0.2788
-Ricky Martin,Shakira,0.507582
-Rusowsky,Sen Senra,0.826111
+Paulina Rubio,Thalía,1.0
+PinkPantheress,Slayyyter,0.508195
+Pol Granch,ROSALÍA & Rauw Alejandro,0.40777
+Pol Granch,Rigoberta Bandini,0.465781
+Pol Granch,Samuraï,0.539563
+Pol Granch,Sen Senra,0.636923
+Pol Granch,Valeria Castro,0.398119
+RAYE,RAYE & 070 Shake,1.0
+RAYE,ROSALÍA,0.42713
+RAYE,Sienna Spiro,0.731541
+RAYE,Zara Larsson,0.730452
+RAYE & 070 Shake,Sienna Spiro,0.239299
+RAYE & 070 Shake,Zara Larsson,0.243099
+ROSA NEON,Urias,0.455768
+ROSALÍA,ROSALÍA & Rauw Alejandro,1.0
+ROSALÍA,Rusowsky,0.35021
+ROSALÍA,Shakira,0.420425
+ROSALÍA,Sílvia Pérez Cruz,0.223553
+ROSALÍA & Rauw Alejandro,Rusowsky,0.223177
+ROSALÍA & Rauw Alejandro,Sen Senra,0.176869
+Ralphie Choo,Rusowsky,0.165501
+Ralphie Choo,Sen Senra,0.105357
+Ralphie Choo,TRISTÁN!,0.117643
+Ramona Lisa,Sky Ferreira,0.575654
+Ramona Lisa,Weyes Blood,0.628165
+Rauw Alejandro,Tokischa,0.294662
+Rebe,Rigoberta Bandini,0.14289
+Rebe,Rusowsky,1.0
+Rebecca Black,Rina Sawayama,0.798555
+Rebecca Black,Rose Gray,0.689974
+Rebecca Black,Slayyyter,1.0
+Rebecca Black,Tove Lo,0.724066
+Rels B,ROSALÍA & Rauw Alejandro,0.090692
+Rels B,Rusowsky,0.506491
+Rels B,Sen Senra,0.672324
+Remy Bond,ROSALÍA,0.233114
+Remy Bond,Saint Avangeline,0.713469
+Remy Bond,Weyes Blood,0.419624
+Remy Bond,Zella Day,0.358187
+Ricky Martin,Shakira,0.512424
+Ricky Martin,Thalía,0.684186
+Rigoberta Bandini,ROSALÍA & Rauw Alejandro,0.106359
+Rigoberta Bandini,Samantha Hudson,0.97038
+Rigoberta Bandini,Samuraï,0.491756
+Rigoberta Bandini,Soleá Morente,0.902666
+Rigoberta Bandini,TRISTÁN!,0.134448
+Rigoberta Bandini,Valeria Castro,0.611008
+Rigoberta Bandini,Vicco,0.590069
+Rigoberta Bandini,Zahara,1.0
+Rina Sawayama,Rose Gray,0.681913
+Rina Sawayama,Sky Ferreira,0.91422
+Rina Sawayama,Slayyyter,0.806332
+Robyn,ROSALÍA,0.360784
+Robyn,Robyn & La Bagatelle Magique,1.0
+Robyn,Rose Gray,0.637187
+Robyn,Róisín Murphy,0.529051
+Robyn,Röyksopp & Robyn,1.0
+Robyn,Sky Ferreira,0.692626
+Robyn,Tove Lo,0.790281
+Robyn & La Bagatelle Magique,Rose Gray,0.207348
+Robyn & La Bagatelle Magique,Róisín Murphy,0.306182
+Robyn & La Bagatelle Magique,Röyksopp & Robyn,0.469334
+Robyn & La Bagatelle Magique,Sophie Ellis-Bextor,0.198297
+Rose Gray,Sky Ferreira,0.477736
+Rose Gray,Slayyyter,0.737031
+Rose Gray,Tove Lo,0.730487
+Rusowsky,Sen Senra,1.0
 Rusowsky,TRISTÁN!,1.0
-Shakira,Thalía,0.921503
-chiara oliver,Natalia Lacunza,0.818865
-nusar3000,Rusowsky,0.516608
-pablopablo,Rusowsky,0.620391
+Róisín Murphy,Röyksopp & Robyn,0.356963
+Róisín Murphy,Sophie Ellis-Bextor,0.441269
+Röyksopp & Robyn,Sophie Ellis-Bextor,0.220255
+Röyksopp & Robyn,Tove Lo,0.300433
+Sabrina Carpenter,Selena Gomez,0.473283
+Sabrina Carpenter,Tate McRae,0.730248
+Sabrina Carpenter,Taylor Swift,1.0
+Sabrina Carpenter,Zara Larsson,0.587357
+Samantha Hudson,Zahara,0.58358
+Samuraï,Vicco,0.431314
+Samuraï,Zahara,0.438474
+Selena Gomez,Taylor Swift,0.399015
+Selena Gomez,Zara Larsson,0.655656
+Sen Senra,TRISTÁN!,0.590165
+Shakira,Thalía,0.91384
+Sienna Spiro,Zara Larsson,0.352733
+Six Sex,TOMASA DEL REAL,0.466687
+Six Sex,Taichu,0.794278
+Six Sex,Tokischa,0.50441
+Six Sex,Yeri MUA,0.446734
+Sky Ferreira,Slayyyter,0.684565
+Slayyyter,Tove Lo,0.741563
+Slayyyter,Troye Sivan,0.633081
+Soleá Morente,Sílvia Pérez Cruz,0.379341
+Soleá Morente,Vicco,0.327653
+Soleá Morente,Zahara,0.778683
+Soto Asa,TOMASA DEL REAL,0.261479
+Sílvia Pérez Cruz,Vicente Amigo,0.226935
+TOMASA DEL REAL,Yeri MUA,0.308584
+Taichu,TOMASA DEL REAL,0.371935
+Tate McRae,Taylor Swift,0.340761
+Tate McRae,Zara Larsson,0.771125
+Tokischa,TOMASA DEL REAL,0.125408
+Tokischa,Yeri MUA,0.427522
+Tomatito,Vicente Amigo,1.0
+Tove Lo,Troye Sivan,0.890046
+Tove Lo,Zara Larsson,0.80066
+UANA,Urias,0.545065
+Valeria Castro,Zahara,0.470463
+cece natalie,Kim Petras,0.484136
+cece natalie,Slayyyter,0.363348
+chiara oliver,CHICA SOBRESALTO,0.125228
+chiara oliver,Claudia Arenas,1.0
+chiara oliver,Judeline,0.181707
+chiara oliver,Leire MArtinez,0.143045
+chiara oliver,Lola Indigo,0.251205
+chiara oliver,Luna Ki,0.14078
+chiara oliver,Mafalda Cardenal,0.529484
+chiara oliver,Malú,0.187135
+chiara oliver,Natalia Lacunza,0.814986
+chiara oliver,Samuraï,0.41608
+chiara oliver,Sen Senra,0.119027
+nusar3000,Ralphie Choo,0.07606
+nusar3000,Rebe,0.0603
+nusar3000,Rusowsky,1.0
+nusar3000,Sen Senra,0.514314
+nusar3000,Soto Asa,0.441895
+pablopablo,Ralphie Choo,0.089191
+pablopablo,Rigoberta Bandini,0.256422
+pablopablo,Rusowsky,0.63269
+pablopablo,TRISTÁN!,0.762337
+pablopablo,Zahara,0.233986
